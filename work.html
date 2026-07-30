@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description"
+        content="Selected work by Morten D. Laursen: cphsecuritywait.dk, christiansoefarten.dk and nofipa. What each one is, what I built, and what the numbers actually are." />
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
+        integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous" />
+
+    <!-- My CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Space+Mono&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="scss/styles.css" />
+
+    <!-- favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5" />
+    <meta name="msapplication-TileColor" content="#da532c" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <script async src="https://umami-forked-tan.vercel.app/script.js"
+        data-website-id="dfa63a34-16ff-4bd4-860a-446ec6b4b2b0"></script>
+    <title>Work - Morten D. Laursen</title>
+</head>
+
+<body>
+    <a href="/" class="back-button">&#8592; Back</a>
+
+    <div class="container" style="max-width: 900px">
+        <h1 class="mt-5">Work</h1>
+        <p class="text-muted">
+            Three things I build and run. Every number on this page is measured, not estimated: traffic comes from
+            my own analytics, and the booking figures come from the booking database itself.
+        </p>
+
+        <hr class="my-5" />
+
+        <!-- cphsecuritywait.dk -->
+        <section>
+            <h2 class="h4">
+                <a href="https://cphsecuritywait.dk">cphsecuritywait.dk</a>
+            </h2>
+            <p class="text-muted mb-3">Live security queue times at Copenhagen Airport</p>
+
+            <img src="/images/work/cph.jpg" class="img-fluid border mb-3"
+                alt="cphsecuritywait.dk showing the current security wait time, a six hour trend graph, passport control times and delayed departures" />
+
+            <p>
+                In July 2022 I was flying to Nice and could not find out how long the security queue was. I built
+                this that weekend. It has run continuously ever since.
+            </p>
+            <p>
+                It reads live data from the airport, falls back through a second source and then its own database if
+                the feed goes quiet, and it has been recording the queue every few minutes for four years. That
+                archive is the interesting part: nobody else has it, because the airport publishes the current
+                number and discards it. The site serves Danish and English, plus an arrive-by planner, passport
+                control times, live parking occupancy, delayed departures and an embeddable widget.
+            </p>
+            <p class="small text-muted">
+                Next.js on Vercel, Postgres and a Python scraper on a Hetzner box, Prisma, umami for analytics.
+                I do all of it: the scraping, the database, the frontend, the hosting, the SEO and the content.
+            </p>
+
+            <div class="row text-center my-4">
+                <div class="col-6 col-md-3 mb-3">
+                    <div class="h4 mb-0">35,000</div>
+                    <div class="small text-muted">visitors in July 2026</div>
+                </div>
+                <div class="col-6 col-md-3 mb-3">
+                    <div class="h4 mb-0">5.8x</div>
+                    <div class="small text-muted">vs July 2025</div>
+                </div>
+                <div class="col-6 col-md-3 mb-3">
+                    <div class="h4 mb-0">79%</div>
+                    <div class="small text-muted">from organic search</div>
+                </div>
+                <div class="col-6 col-md-3 mb-3">
+                    <div class="h4 mb-0">174,000</div>
+                    <div class="small text-muted">visitors all time</div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5" />
+
+        <!-- christiansoefarten.dk -->
+        <section>
+            <h2 class="h4">
+                <a href="https://christiansoefarten.dk">christiansoefarten.dk</a>
+            </h2>
+            <p class="text-muted mb-3">
+                The ferry from Bornholm to Christiansø, Denmark's easternmost point
+            </p>
+
+            <div class="row mb-3">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <img src="/images/work/cf-before.jpg" class="img-fluid border"
+                        alt="The previous christiansoefarten.dk: a fixed-width layout with overlapping panels and highlighted text" />
+                    <div class="small text-muted mt-1">Before</div>
+                </div>
+                <div class="col-md-6">
+                    <img src="/images/work/cf-after.jpg" class="img-fluid border"
+                        alt="The new christiansoefarten.dk: a full-width photographic hero with clear navigation and a booking call to action" />
+                    <div class="small text-muted mt-1">After</div>
+                </div>
+            </div>
+
+            <p>
+                Christiansøfarten sails to a 300 year old island community with no cars and about 90 residents.
+                The previous site had served them for well over a decade and had reached the point where the
+                fuel surcharge notice overlapped the departures panel.
+            </p>
+            <p>
+                The rebuild was deliberately not a rewrite of everything. Their booking engine works, holds years
+                of history and is what the crew uses on the quay, so I left it alone and rebuilt the public site
+                on top of it. Lower risk, and the money kept flowing the whole way through.
+            </p>
+
+            <h3 class="h6 mt-4">A CMS built from scratch on Payload</h3>
+            <p>
+                The client edits everything themselves, so the content model mattered more than the design. I built
+                it on Payload 3 against Postgres, with <strong>28 custom content blocks</strong>: hero, schedule,
+                experiences, events, FAQ, tables, callouts, galleries and so on. Pages are assembled from blocks
+                rather than typed into one big rich text field, which is what keeps a site like this from decaying
+                after handover.
+            </p>
+            <p>
+                It runs in <strong>three languages</strong>, Danish, English and German, with Danish as the default
+                and fallback so a half-translated page shows Danish rather than nothing. Translation is
+                AI-assisted from inside the admin: the editor picks a model, and a translate-all action fills in
+                the other two languages for them to review. Also wired in: SEO fields, site search, redirects,
+                nested docs, a form builder and live preview.
+            </p>
+            <p class="small text-muted">
+                Payload 3 on Postgres (Neon), Next.js 16, React 19, Tailwind 4, Vercel Blob for media, deployed on
+                Vercel.
+            </p>
+
+            <div class="row text-center my-4">
+                <div class="col-6 col-md-3 mb-3">
+                    <div class="h4 mb-0">16,500</div>
+                    <div class="small text-muted">visitors in July 2026</div>
+                </div>
+                <div class="col-6 col-md-3 mb-3">
+                    <div class="h4 mb-0">43,000</div>
+                    <div class="small text-muted">pageviews in July 2026</div>
+                </div>
+                <div class="col-6 col-md-3 mb-3">
+                    <div class="h4 mb-0">28% to 53%</div>
+                    <div class="small text-muted">bookings made on mobile</div>
+                </div>
+                <div class="col-6 col-md-3 mb-3">
+                    <div class="h4 mb-0">3</div>
+                    <div class="small text-muted">languages</div>
+                </div>
+            </div>
+
+            <p class="small text-muted">
+                On that mobile figure, because it is the one that matters and it is easy to overstate. Comparing
+                the same season either side of the relaunch, May to July, from the booking database: 2025 had
+                13,580 bookings of which 3,830 were made on a phone. 2026 had 13,750 bookings of which 7,214 were.
+                Total bookings are flat, and they should be. The ferry has a fixed number of seats and peak summer
+                sells out either way, so no website can sell more. What a rebuild can change is how easily people
+                can book, and mobile went from a minority channel to the majority one.
+            </p>
+        </section>
+
+        <hr class="my-5" />
+
+        <!-- nofipa -->
+        <section>
+            <h2 class="h4">nofipa</h2>
+            <p class="text-muted mb-3">Gold trading and pawn, Copenhagen</p>
+            <p>
+                My day job. I am Head of IT and own the technology end to end: the systems the business runs on,
+                internal automation, integrations, security and IT strategy, plus the customer-facing sites
+                <a href="https://pantsat.dk">pantsat.dk</a> and
+                <a href="https://nordiskguld.dk">nordiskguld.dk</a>, now also launching into Sweden. I lead the IT
+                team and am currently growing it.
+            </p>
+            <p class="small text-muted">
+                Mostly TypeScript and Node, Next.js, Directus, Postgres and a lot of process automation.
+            </p>
+        </section>
+
+        <hr class="my-5" />
+
+        <section class="mb-5">
+            <h2 class="h5">Working together</h2>
+            <p>
+                I take on a small number of freelance projects through MDL Consulting, usually for businesses that
+                need a site that actually brings customers in rather than one that just exists. If that sounds like
+                you, reach me on
+                <a href="https://www.linkedin.com/in/mortendlaursen/">LinkedIn</a>.
+                <!-- TODO: swap for hi@mortendlaursen.dk once the domain has MX records.
+                     It has none today, so mail sent there is silently lost.
+                     Guide: vault/it-guides/Custom domain email (free) - Poststack + SMTP2GO + ForwardEmail -->
+            </p>
+        </section>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"
+        integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx"
+        crossorigin="anonymous"></script>
+    <script src="js/site.js"></script>
+</body>
+
+</html>
