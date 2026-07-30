@@ -54,6 +54,13 @@ a:hover {
   padding: 0 0 0.75rem 1rem;
 }
 
+@media (min-width: 992px) {
+  .img-sticky {
+    position: sticky;
+    top: 2rem;
+  }
+}
+
 .img-wrapper img {
   width: 100%;
 }
