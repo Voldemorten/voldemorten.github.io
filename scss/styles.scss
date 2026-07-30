@@ -73,6 +73,15 @@ a {
     }
 }
 
+// Illustration tracks the scroll on wide screens. Below lg it sits under the
+// text, where sticking it would just cover what you are reading.
+.img-sticky {
+    @media (min-width: $lg) {
+        position: sticky;
+        top: 2rem;
+    }
+}
+
 .img-wrapper {
     img {
         width: 100%;
