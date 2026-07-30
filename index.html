@@ -241,7 +241,10 @@
                 </div>
             </div>
             <div class="col-lg-6 mt-n4 mt-md-0">
-                <div class="img-wrapper img-sticky position-relative text-center px-md-5">
+                <!-- No position-relative: Bootstrap declares it !important,
+                     which silently beat position:sticky. Nothing depended on
+                     it; the caption rule only sets an inert `bottom`. -->
+                <div class="img-wrapper img-sticky text-center px-md-5">
                     <img src="images/karikatur_flipped_small_compressed.png"
                         alt="Caricature illustration of Morten at a laptop" />
                     <div class="mt-n4">
